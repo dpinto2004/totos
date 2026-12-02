@@ -797,6 +797,17 @@
     38
    ],
    "fonte": "auto"
+  },
+  {
+   "data": "2026-12-01",
+   "numeros": [
+    10,
+    14,
+    15,
+    17,
+    23
+   ],
+   "fonte": "manual"
   }
  ],
  "historico": [
@@ -809,7 +820,7 @@
    "fim": "2026-10-21"
   }
  ],
- "atualizado": 1795830316300,
+ "atualizado": 1796195763548,
  "cofre": {
   "salt": "KZ5jqMjwEnJ6k9zz8rU7+w==",
   "iv": "sPLznsT2zbNq+TK+",
