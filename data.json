@@ -832,17 +832,6 @@
    "fonte": "manual"
   },
   {
-   "data": "2026-12-12",
-   "numeros": [
-    22,
-    25,
-    32,
-    37,
-    39
-   ],
-   "fonte": "manual"
-  },
-  {
    "data": "2026-12-11",
    "numeros": [
     22,
@@ -864,7 +853,7 @@
    "fim": "2026-10-21"
   }
  ],
- "atualizado": 1797069580279,
+ "atualizado": 1797080266226,
  "cofre": {
   "salt": "KZ5jqMjwEnJ6k9zz8rU7+w==",
   "iv": "sPLznsT2zbNq+TK+",
