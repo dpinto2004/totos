@@ -852,6 +852,17 @@
     50
    ],
    "fonte": "auto"
+  },
+  {
+   "data": "2026-12-18",
+   "numeros": [
+    34,
+    36,
+    42,
+    44,
+    48
+   ],
+   "fonte": "auto"
   }
  ],
  "historico": [
@@ -864,7 +875,7 @@
    "fim": "2026-10-21"
   }
  ],
- "atualizado": 1797407637719,
+ "atualizado": 1797633298911,
  "cofre": {
   "salt": "KZ5jqMjwEnJ6k9zz8rU7+w==",
   "iv": "sPLznsT2zbNq+TK+",
